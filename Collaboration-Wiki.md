@@ -15,7 +15,6 @@ git status;
 if (staged_files_exist) {
     git commit;
 }
-
 // Do this last step only if you want to upload your experimental branch
 git push -u origin <name_of_your_experimental_branch>;```
 

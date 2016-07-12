@@ -4,7 +4,6 @@ To ensure that collaboration via git works fine with our team we agreed on the f
 
 2. Compress them into logical commit blocks when pushing to master (F.e. if you have "Work in Progress" commits for a feature, squash them all into the commit that actually adds said feature).
 You can do so by using git's rebase feature:
-
    ```git rebase -i origin/master;```
 
 3. Make a separate branch if experimental code has to be shared/looked at by others/needs to be uploaded for a meeting:

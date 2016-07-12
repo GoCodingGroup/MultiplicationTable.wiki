@@ -40,4 +40,5 @@ You can do so by using git's rebase feature:
    if (changes on origin/master exist) {
       git pull;
    }
-   git merge <name_of_your_experimental_branch>; ```
+   git merge <name_of_your_experimental_branch>;
+```

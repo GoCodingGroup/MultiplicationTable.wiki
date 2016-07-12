@@ -5,8 +5,7 @@ To ensure that collaboration via git works fine with our team we agreed on the f
 2. Compress them into logical commit blocks when pushing to master (F.e. if you have "Work in Progress" commits for a feature, squash them all into the commit that actually adds said feature).
 You can do so by using git's rebase feature:
    ```
-   git rebase -i origin/master;
-   ```
+   git rebase -i origin/master;```
 
 
 
@@ -23,8 +22,7 @@ You can do so by using git's rebase feature:
    }
 
    // Do this last step only if you want to upload your experimental branch
-   git push -u origin <name_of_your_experimental_branch>;
-   ```
+   git push -u origin <name_of_your_experimental_branch>;```
 
 4. If we decide to merge an experimental change with the master branch, the following procedure should avoid mess:
     
@@ -40,5 +38,4 @@ You can do so by using git's rebase feature:
    if (changes on origin/master exist) {
       git pull;
    }
-   git merge <name_of_your_experimental_branch>;
-   ```
+   git merge <name_of_your_experimental_branch>;```

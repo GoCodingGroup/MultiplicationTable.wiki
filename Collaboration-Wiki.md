@@ -12,12 +12,13 @@ You can do so by using git's rebase feature:
 
 3. Make a separate branch if experimental code has to be shared/looked at by others/needs to be uploaded for a meeting:
 ```
-   while (changes were made to files and they need to be committed on a different branch) {
-       git add <File_that_needs_to_be_committed>;  // Note: use git add -A if you want to stage all files
+   while (changes were made on local master) {
+       // Note: use git add -A if you want to stage all files
+       git add <File_that_needs_to_be_committed>;
    }
    git checkout -b <name_of_your_experimental_branch>;
    git status;
-   if (staged_files_exist) {
+   if (staged files exist) {
       git commit;
    }
 
@@ -27,11 +28,17 @@ You can do so by using git's rebase feature:
 
 4. If we decide to merge an experimental change with the master branch, the following procedure should avoid mess:
     
-```git fetch;
-git checkout <name_of_your_experimental_branch>;
-git rebase -i origin/master; // Clean up commits in this step as well, see step 2. for details
-git checkout master;
-if (changes on origin/master exist) {
-    git pull;
-}
-git merge <name_of_your_experimental_branch>;```
+```
+   git fetch;
+   git checkout <name_of_your_experimental_branch>;
+
+   // Clean up commits (see step 2. for details)
+   // As a cool side effect this prevents the "merge" commits
+   // That git would create if we merge without rebasing first
+   git rebase -i origin/master;
+   git checkout master;
+   if (changes on origin/master exist) {
+      git pull;
+   }
+   git merge <name_of_your_experimental_branch>;
+```

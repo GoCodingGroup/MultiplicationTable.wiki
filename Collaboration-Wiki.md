@@ -1,47 +1,17 @@
 To ensure that collaboration via git works fine with our team we agreed on the following rules:
 
-1. Keep commits locally for as long as is possible.
+Use this branching model: http://nvie.com/posts/a-successful-git-branching-model/
 
-2. Keep commits in logical but small units. This makes rebasing (to merge) feature branches that were based on older commits of the master branch easier.
+In short:
 
-3. Compress them into logical commit blocks when pushing to master (F.e. if you have "Work in Progress" commits for a feature, squash them all into the commit that actually adds said feature).
-You can do so by using git's rebase feature:
-   ```
-   git rebase -i origin/master;
+1. To create a new feature, create a feature-[featurename] branch where you can experiment with the new feature. In a feature branch you should only experiment with one specific feature. Do NOT mix and match. Try to keep commits in the feature branch logical and small. Also try to keep the feature branch local to your own machine but don't feel to bad about pushing it to GitHub to show off your work (just delete it when it's no longer needed as described in step 3).
+
+2. Once a feature is finished, compress the commits into a single feature commit and merge into the develop branch.
+
+```
+   git rebase -i origin/develop;
 ```
 
+3. Delete the old feature-branch both locally and (if ever pushed) on GitHub.
 
-
-4. Make a separate branch if experimental code has to be shared/looked at by others/needs to be uploaded for a meeting:
-   ```
-   while (changes were made on local master) {
-       // Note: use git add -A if you want to stage all files
-       git add <File_that_needs_to_be_committed>;
-   }
-   git checkout -b <name_of_your_experimental_branch>;
-   git status;
-   if (staged files exist) {
-      git commit;
-   }
-
-   // Do this last step only if you want to upload your experimental branch
-   git push -u origin <name_of_your_experimental_branch>;
-```
-
-5. If we decide to merge an experimental change with the master branch, the following procedure should avoid mess:
-    
-   ```
-   git fetch;
-   git checkout <name_of_your_experimental_branch>;
-
-   /* Clean up commits (see step 2. for details). As a cool side effect this 
-    * prevents the "merge" commits that git would create if we merged without
-    * rebasing first.
-    */
-   git rebase -i origin/master;
-   git checkout master;
-   if (changes on origin/master exist) {
-      git pull;
-   }
-   git merge <name_of_your_experimental_branch>;
-```
+3. To release a new version, merge (using fast-forward) into the master branch and tag the version. Might be a good idea to cryptographically sign this tag.

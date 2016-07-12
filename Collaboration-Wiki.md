@@ -2,7 +2,9 @@ To ensure that collaboration via git works fine with our team we agreed on the f
 
 1. Keep commits locally for as long as is possible.
 
-2. Compress them into logical commit blocks when pushing to master (F.e. if you have "Work in Progress" commits for a feature, squash them all into the commit that actually adds said feature).
+2. Keep commits in logical but small units. This makes rebasing (to merge) feature branches that were based on older commits of the master branch easier.
+
+3. Compress them into logical commit blocks when pushing to master (F.e. if you have "Work in Progress" commits for a feature, squash them all into the commit that actually adds said feature).
 You can do so by using git's rebase feature:
    ```
    git rebase -i origin/master;
@@ -10,7 +12,7 @@ You can do so by using git's rebase feature:
 
 
 
-3. Make a separate branch if experimental code has to be shared/looked at by others/needs to be uploaded for a meeting:
+4. Make a separate branch if experimental code has to be shared/looked at by others/needs to be uploaded for a meeting:
    ```
    while (changes were made on local master) {
        // Note: use git add -A if you want to stage all files
@@ -26,7 +28,7 @@ You can do so by using git's rebase feature:
    git push -u origin <name_of_your_experimental_branch>;
 ```
 
-4. If we decide to merge an experimental change with the master branch, the following procedure should avoid mess:
+5. If we decide to merge an experimental change with the master branch, the following procedure should avoid mess:
     
    ```
    git fetch;

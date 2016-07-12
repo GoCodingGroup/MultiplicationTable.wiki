@@ -8,10 +8,10 @@ In short:
 
 2. Once a feature is finished, compress the commits into a single feature commit and merge into the develop branch.
 
-```
+   ```
    git rebase -i origin/develop;
 ```
 
 3. Delete the old feature-branch both locally and (if ever pushed) on GitHub.
 
-3. To release a new version, merge (using fast-forward) into the master branch and tag the version. Might be a good idea to cryptographically sign this tag.
+4. To release a new version, merge (using fast-forward) into the master branch and tag the version. Might be a good idea to cryptographically sign this tag.

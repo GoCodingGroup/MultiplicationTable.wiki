@@ -32,9 +32,9 @@ You can do so by using git's rebase feature:
    git fetch;
    git checkout <name_of_your_experimental_branch>;
 
-   // Clean up commits (see step 2. for details)
-   // As a cool side effect this prevents the "merge" commits
-   // That git would create if we merge without rebasing first
+   /* Clean up commits (see step 2. for details). As a cool side effect this prevents 
+    * the "merge" commits that git would create if we merge without rebasing first.
+    */
    git rebase -i origin/master;
    git checkout master;
    if (changes on origin/master exist) {

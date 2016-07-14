@@ -9,19 +9,19 @@ In short:
 2. Once a feature is finished, compress the commits into a single feature commit and merge into the develop branch.
 
    ```
-   git rebase -i origin/develop;    // Compress commits and write commit message describing your changes
-   git checkout develop;            // Switch to develop branch
-   git fetch;                       // Fetch any changes that are not on your local working copy
-   git pull;                        // Get your local develop branch up-to-date
-   git merge feature-[featurename]; // Merge feature branch into develop branch
-   git push origin develop;         // Push changes
+   1. git rebase -i origin/develop;    // Compress commits and write commit message describing your changes
+   2. git checkout develop;            // Switch to develop branch
+   3. git fetch;                       // Fetch any changes that are not on your local working copy
+   4. git pull;                        // Get your local develop branch up-to-date
+   5. git merge feature-[featurename]; // Merge feature branch into develop branch
+   6. git push origin develop;         // Push changes
 ```
 
 3. Delete the old feature-branch both locally and (if ever pushed) on GitHub.
 
    ```
-   git branch -d feature-[featurename];            // Delete local branch
-   git push origin --delete feature-[featurename]; // Delete remote branch on github
+    1.  git branch -d feature-[featurename];            // Delete local branch
+   (2.) git push origin --delete feature-[featurename]; // Delete remote branch on github
 ```
 
 4. To release a new version, merge (using fast-forward) into the master branch and tag the version. Might be a good idea to cryptographically sign this tag.

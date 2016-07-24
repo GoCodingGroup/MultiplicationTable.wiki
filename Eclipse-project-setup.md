@@ -1,12 +1,7 @@
 ## Necessary Tools to follow this guide:
   * [Git for Windows](https://git-for-windows.github.io/)  
   * [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-  * [Gradle](https://gradle.org/gradle-download/)  
-    - Unzip to ~/gradle/  
-    - Open ~/.bash_profile in a text editor (create if not present)  
-    - insert `export PATH="$PATH:$HOME/gradle/bin/"`  
-    - save and restart git bash if it is currently open  
-    - enter `gradle --version` in git bash to verify that the installation worked correctly  
+  * [Gradle](https://gradle.org/gradle-download/) See [here](https://github.com/GoCodingGroup/MultiplicationTable/wiki/Gradle-install-help) or [here](https://docs.gradle.org/current/userguide/installation.html?_ga=1.227741533.1103002020.1469367729) for installation help.
   * [Eclipse](http://www.eclipse.org/)
 
 ## Installation Steps:

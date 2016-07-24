@@ -3,8 +3,7 @@
 $ git checkout feature-[featurename]
 $ git rebase -i origin/develop  
 $ git checkout develop  
-$ git fetch  
-$ git pull  
+$ git fetch; git pull  
 $ git merge feature-[featurename]  
 $ git push origin develop
 ```

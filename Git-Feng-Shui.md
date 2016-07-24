@@ -1,10 +1,10 @@
 ### Compress multiple feature commits and push them to the develop branch:
 ```
 $ git checkout feature-[featurename]
-$ git rebase -i origin/develop  
-$ git checkout develop  
-$ git fetch; git pull  
-$ git merge feature-[featurename]  
+$ git rebase -i origin/develop
+$ git checkout develop
+$ git fetch; git pull
+$ git merge feature-[featurename]
 $ git push origin develop
 ```
 

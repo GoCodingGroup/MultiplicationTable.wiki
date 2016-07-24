@@ -5,5 +5,4 @@
 3. git fetch  
 4. git pull  
 5. git merge feature-[featurename]  
-6. git push origin develop
-```
+6. git push origin develop```

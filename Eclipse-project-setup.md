@@ -6,7 +6,7 @@
 
 ## Installation Steps:
 1. Open Git bash
-2. Navigate to your desired directory using `cd` and enter:
+2. Navigate to your desired directory using cd and enter:
 ```
 $ git clone https://github.com/GoCodingGroup/MultiplicationTable.git  
 $ cd MultiplicationTable  

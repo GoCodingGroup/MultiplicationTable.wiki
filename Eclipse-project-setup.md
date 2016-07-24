@@ -21,6 +21,6 @@
 7. Execute these in Order:  
 -> Select File -> Import -> Git -> Projects from Git -> Existing local repository -> Add -> Browse -> Choose directory "MultiplicationTable" that you cloned into in step 3 -> Finish -> Select MultiplicationTable and hit next -> Select "Import existing Eclipse projects" and hit next -> Choose the MultiplicationTable project and hit Finish.
 
-## Bugs:
+## Error fixing:
 * If eclipse spews out tons of errors stating "Access restriction: ...":  
   -> Highlight the project root in eclipse's Package explorer -> hit alt+enter -> Java Build Path -> Select the tab "Libraries" -> Highlight "JRE System Library [...]" -> Hit "Edit..." on the right -> Select "Workspace default JRE" -> Finish -> Apply -> OK

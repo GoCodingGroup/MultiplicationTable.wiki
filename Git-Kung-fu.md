@@ -7,3 +7,9 @@
 5. git merge feature-[featurename]  
 6. git push origin develop
 ```
+
+### Delete a feature branch locally and on remote
+```
+1. git branch -d feature-[featurename]
+2. git push origin --delete feature-[featurename]
+```

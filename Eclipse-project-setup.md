@@ -6,11 +6,13 @@
 
 ## Installation Steps:
 1. Open Git bash
-2. Navigate to your desired directory using `cd`
-3. `git clone https://github.com/GoCodingGroup/MultiplicationTable.git`
-4. `cd MultiplicationTable`
-5. `git co -b develop`
-6. `gradle eclipse`
+2. Navigate to your desired directory using `cd` and enter:
+```
+$ git clone https://github.com/GoCodingGroup/MultiplicationTable.git  
+$ cd MultiplicationTable  
+$ git co -b develop  
+$ gradle eclipse  
+```
 7. Open Eclipse and create a new workspace folder (File -> Switch Workspace -> Other)  
    - **NOTE:** you _can_ choose an existing workspace but this *might* mess with our current gradle config. Look at the error fixing section section for information
 8. Execute these in Order:  

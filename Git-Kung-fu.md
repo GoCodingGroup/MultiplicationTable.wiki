@@ -1,4 +1,4 @@
-
+### Compress multiple feature commits and push them to the develop branch:
 ```
    1. git rebase -i origin/develop;    // Compress commits and write commit message describing your changes
    2. git checkout develop;            // Switch to develop branch

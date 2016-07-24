@@ -1,15 +1,28 @@
 ### Compress multiple feature commits and push them to the develop branch:
 ```
-1. git rebase -i origin/develop  
-2. git checkout develop  
-3. git fetch  
-4. git pull  
-5. git merge feature-[featurename]  
-6. git push origin develop
+$ git checkout feature-[featurename]
+$ git rebase -i origin/develop  
+$ git checkout develop  
+$ git fetch  
+$ git pull  
+$ git merge feature-[featurename]  
+$ git push origin develop
 ```
 
 ### Delete a feature branch locally and on remote
 ```
-1. git branch -d feature-[featurename]
-2. git push origin --delete feature-[featurename]
+$ git branch -d feature-[featurename]
+$ git push origin --delete feature-[featurename]
+```
+
+### Release a new version (unfinished tutorial)
+```
+$ git checkout develop
+$ git fetch; git pull
+$ git rebase -i origin/master
+$ git checkout master
+$ git fetch; git pull  
+$ git merge develop
+$ git tag -a [release/<version_number>]
+$ git push origin master
 ```

@@ -1,11 +1,6 @@
-To ensure that collaboration via git works fine with our team we agreed on the following rules:
+To ensure that collaboration via git works fine with our team we agreed to use [this](http://nvie.com/posts/a-successful-git-branching-model/) branching model.
 
-Use this branching model: http://nvie.com/posts/a-successful-git-branching-model/
-
-In short:
-
-1. To create a new feature, create a feature-[featurename] branch where you can experiment with the new feature. In a feature branch you should only experiment with one specific feature. Do NOT mix and match. Try to keep commits in the feature branch logical and small. Also try to keep the feature branch local to your own machine but don't feel to bad about pushing it to GitHub to show off your work (just delete it when it's no longer needed as described in step 3).
-
+1. To create a new feature, create a feature-[featurename] branch where you can experiment with the new feature. In a feature branch you should only experiment with one specific feature. Do NOT mix and match. Try to keep commits in the feature branch logical and small. Also try to keep the feature branch local to your own machine but don't feel to bad about pushing it to GitHub to show off your work (just delete it when it's no longer needed as described in step 3).  
 2. Once a feature is finished, [compress the commits into a single feature commit and merge into the develop branch.](https://github.com/GoCodingGroup/MultiplicationTable/wiki/Git-Kung-fu)
 
 3. Delete the old feature-branch both locally and (if ever pushed) on GitHub.

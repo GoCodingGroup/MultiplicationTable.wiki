@@ -1,14 +1,13 @@
 ## Necessary Tools to follow this guide:
-  * Git client (windows only): https://git-for-windows.github.io/  
-    - simply install
-  * JDK 8 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-  * Gradle toolset for automated project setup: https://gradle.org/gradle-download/  
+  * [Git for Windows](https://git-for-windows.github.io/)  
+  * [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+  * [Gradle](https://gradle.org/gradle-download/)  
     - Unzip to ~/gradle/  
     - Open ~/.bash_profile in a text editor (create if not present)  
     - insert `export PATH="$PATH:$HOME/gradle/bin/"`  
     - save and restart git bash if it is currently open  
     - enter `gradle --version` in git bash to verify that the installation worked correctly  
-  * Eclipse http://www.eclipse.org/
+  * [Eclipse](http://www.eclipse.org/)
 
 ## Installation Steps:
 1. Open Git bash

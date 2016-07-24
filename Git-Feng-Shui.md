@@ -8,11 +8,13 @@ $ git merge feature-[featurename]
 $ git push origin develop
 ```
 
+
 ### Delete a feature branch locally and on remote
 ```
 $ git branch -d feature-[featurename]
 $ git push origin --delete feature-[featurename]
 ```
+
 
 ### Release a new version (unfinished tutorial)
 ```

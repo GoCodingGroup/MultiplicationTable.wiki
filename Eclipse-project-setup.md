@@ -17,8 +17,7 @@
 4. `cd MultiplicationTable`
 5. `gradle eclipse`
 6. Open Eclipse and create a new workspace folder (File -> Switch Workspace -> Other)  
-   - **NOTE:** you _can_ choose an existing workspace but this *might* mess with our current gradle config. Look at the Bugs     
-      section for information
+   - **NOTE:** you _can_ choose an existing workspace but this *might* mess with our current gradle config. Look at the error fixing section section for information
 7. Execute these in Order:  
 -> Select File -> Import -> Git -> Projects from Git -> Existing local repository -> Add -> Browse -> Choose directory "MultiplicationTable" that you cloned into in step 3 -> Finish -> Select MultiplicationTable and hit next -> Select "Import existing Eclipse projects" and hit next -> Choose the MultiplicationTable project and hit Finish.
 

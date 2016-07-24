@@ -8,10 +8,10 @@
 * Open Git bash
 * Navigate to your desired directory using cd and enter:  
 ```
-git clone https://github.com/GoCodingGroup/MultiplicationTable.git  
-cd MultiplicationTable  
-git co -b develop  
-gradle eclipse  
+$ git clone https://github.com/GoCodingGroup/MultiplicationTable.git  
+$ cd MultiplicationTable  
+$ git co -b develop  
+$ gradle eclipse  
 ```
 
 * Open Eclipse and create a new workspace folder (File -> Switch Workspace -> Other)  

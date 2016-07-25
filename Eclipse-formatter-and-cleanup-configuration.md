@@ -5,7 +5,7 @@ Eclipse allows users to share their code formatter and code cleanup settings. To
 ## Installation guide:
 * Check out the latest commit from the feature-prettyCode branch to get started.
 * Inside eclipse go to "Window" -> "Preferences" and then under "Java" expand "Code Style.
-* Click on "Clean Up", then "Import..." and select the "GoCodingGroup_cleanup.xml" file inside <MultiplicationTableGitDir>/eclipse/ on your machine.  
+* Click on "Clean Up", then "Import..." and select the "GoCodingGroup_cleanup.xml" file inside "MultiplicationTableGitDir/eclipse/" on your machine.  
 
 ![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_settings/Cleanup.png)
 

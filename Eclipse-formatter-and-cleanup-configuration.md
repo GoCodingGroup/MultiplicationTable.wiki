@@ -7,15 +7,15 @@ Eclipse allows users to share their code formatter and code cleanup settings. To
 * Inside eclipse go to "Window" -> "Preferences" and then under "Java" expand "Code Style.
 * Click on "Clean Up", then "Import..." and select the "GoCodingGroup_cleanup.xml" file inside <MultiplicationTableGitDir>/eclipse/ on your machine.  
 
-![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/feature-prettyCode/eclipse/tutorial_settings/Cleanup.png)
+![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_settings/Cleanup.png)
 
 * Do the same for the "Formatter" option, only this time selecting "GoCodingGroup_formatter.xml" as your file.
 
-![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/feature-prettyCode/eclipse/tutorial_settings/Formatter.png)
+![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_settings/Formatter.png)
 
 * Click "Organize Imports" and then replace both values "99" with a zero.
 
-![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/feature-prettyCode/eclipse/tutorial_settings/OrganizeImports.png)
+![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_settings/OrganizeImports.png)
 
 * Finally, to prevent you from forgetting to apply a the formatting rules before committing, Enable "Perform the selected actions on save" under "Java" -> "Editor" -> "Save Actions" in the settings pane. Make sure that "Format source code" -> "Format all lines" and "Organize imports" is selected.
 

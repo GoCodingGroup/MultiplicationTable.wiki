@@ -1,6 +1,7 @@
 ### Compress multiple feature commits and push them to the develop branch:
 ```
 $ git checkout feature-[featurename]
+$ git fetch; git pull
 $ git rebase -i origin/develop
 $ git checkout develop
 $ git fetch; git pull

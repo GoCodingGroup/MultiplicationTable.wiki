@@ -19,4 +19,4 @@ Eclipse allows users to share their code formatter and code cleanup settings. To
 
 * Finally, to prevent you from forgetting to apply a the formatting rules before committing, Enable "Perform the selected actions on save" under "Java" -> "Editor" -> "Save Actions" in the settings pane. Make sure that "Format source code" -> "Format all lines" and "Organize imports" is selected.
 
-![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/feature-prettyCode/eclipse/tutorial_settings/SaveActions.png)
+![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_settings/SaveActions.png)

@@ -1,3 +1,4 @@
+* [Download](https://gradle.org/gradle-download/) gradle
 * Unzip to ~/gradle/  
 * Open ~/.bash_profile in a text editor (create if not present)  
 * insert `export PATH="$PATH:$HOME/gradle/bin/"`  

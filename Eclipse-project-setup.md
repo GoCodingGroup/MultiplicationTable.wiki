@@ -41,3 +41,6 @@ $ gradle eclipse
 * If eclipse spews out tons of errors stating "Access restriction: ...":  
   -> Highlight the project root in eclipse's Package explorer -> hit alt+enter -> Java Build Path -> Select the tab "Libraries" -> Highlight "JRE System Library [...]" -> Hit "Edit..." on the right -> Select "Workspace default JRE" -> Finish -> Apply -> OK
 
+![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_setup/eclipse8.png)
+
+![What it should look like](https://github.com/GoCodingGroup/MultiplicationTable/blob/tutorial_img/eclipse/tutorial_setup/eclipse9.png)

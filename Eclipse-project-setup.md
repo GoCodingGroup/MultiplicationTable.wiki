@@ -10,7 +10,7 @@
 ```
 $ git clone https://github.com/GoCodingGroup/MultiplicationTable.git  
 $ cd MultiplicationTable  
-$ git co -b develop origin/develop  
+$ git checkout -b develop origin/develop  
 $ gradle eclipse  
 ```
 

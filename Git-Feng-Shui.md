@@ -4,8 +4,7 @@ $ git checkout feature-[featurename]
 $ git fetch; git pull
 $ git rebase -i origin/develop
 $ git checkout develop
-$ git fetch; git pull
-$ git merge feature-[featurename]
+$ git merge feature-[featurename] --no-ff
 $ git push origin develop
 ```
 
@@ -22,8 +21,7 @@ $ git push origin --delete feature-[featurename]
 $ git checkout develop
 $ git fetch; git pull
 $ git rebase -i origin/master
-$ git checkout master
-$ git fetch; git pull  
+$ git checkout master  
 $ git merge develop
 $ git tag -a [release/<version_number>]
 $ git push origin master

@@ -22,7 +22,7 @@ $ git checkout develop
 $ git fetch; git pull
 $ git rebase -i origin/master
 $ git checkout master  
-$ git merge develop
+$ git merge develop --no-ff
 $ git tag -a [release/<version_number>]
 $ git push origin master
 ```
